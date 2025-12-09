@@ -1,0 +1,4 @@
+digraph G {
+	node [style=filled, fillcolor=lightblue];
+	node0 [label = "<f0> Guatemala,Chimaltenango,SanJose,Solola,Jalapa,LaLibertad | <f1> Guatemala,Chimaltenango,Solola,Jalapa,LaLibertad" shape = "record"];
+}
